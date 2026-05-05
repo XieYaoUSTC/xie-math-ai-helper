@@ -65,7 +65,7 @@
 
 | 类型 | 网址 |
 |---|---|
-| **配套资源公开仓库(主)** | https://github.com/SerendipitySLR/xie-math-ai-helper |
+| **配套资源公开仓库(主)** | https://github.com/XieYaoUSTC/xie-math-ai-helper |
 | 智能体应用地址(Coze H5) | 由张孟手机 15255635465 注册扣子 → 一键导入仓库 `智能体提示词.md` 后生成 |
 | 项目联系邮箱 | [可选,填入张孟教学邮箱] |
 
@@ -123,7 +123,7 @@
 
 - [x] 第一作者:张孟、15255635465、合肥市蜀山区湖东小学 · 小学数学教师
 - [ ] 团队成员是否需要拉同事入伙(可加 1-2 人,体现教研组协作)
-- [x] 主网址已锁定:https://github.com/SerendipitySLR/xie-math-ai-helper(等用户一次 `gh auth login` 后,运行 `bash scripts/push-to-github.sh` 即生效)
+- [x] 主网址已锁定:https://github.com/XieYaoUSTC/xie-math-ai-helper(等用户一次 `gh auth login` 后,运行 `bash scripts/push-to-github.sh` 即生效)
 - [x] 学校具体行政区:**蜀山区**
 - [ ] 联系邮箱(可选,推荐加张孟教学邮箱便于评审联系)
 - [x] 各字段字数不超限(自查:解决问题 95 字、特色创新 96 字、内容简介 299 字)

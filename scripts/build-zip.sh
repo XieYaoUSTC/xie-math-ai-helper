@@ -68,7 +68,7 @@ cat > "${DEST}/README.md" <<'EOF'
 
 - 张孟 · 合肥市蜀山区湖东小学
 - 15255635465
-- 仓库:https://github.com/SerendipitySLR/xie-math-ai-helper
+- 仓库:https://github.com/XieYaoUSTC/xie-math-ai-helper
 EOF
 
 # 打包
